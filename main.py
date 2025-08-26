@@ -3,7 +3,7 @@ from generate_tands import generate_Script_Title
 
 st.header("小红书标题文案生成器")
 with st.sidebar:
-    api_key = st.text_input("请输入你的DeepSeekapi秘钥")
+    api_key = st.text_input("请输入你的DeepSeekapi秘钥",type='password')
     st.markdown('["获取DeepSeekAPI秘钥"]("https://platform.deepseek.com")')
 subject = st.text_input("请你输入一个主题")
 submit = st.button("生成")
